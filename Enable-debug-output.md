@@ -1,6 +1,4 @@
-# Enable debugging
-
-To enable debugging, use the following action:
+To enable debug output, use the following action:
 
 ```
 action: logger.set_level
